@@ -1,0 +1,21 @@
+{
+  "name": "Medavik Player",
+  "short_name": "Medavik",
+  "description": "Библиотека и запуск HTML-файлов и медиа",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0c0f16",
+  "theme_color": "#10131b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
